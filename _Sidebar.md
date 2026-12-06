@@ -1,5 +1,6 @@
 ### WaveDeck Studio
 - [[Home]]
+- [[GUI Walkthrough|GUI-Walkthrough]]
 - [[WaveJSON Reference|WaveJSON-Reference]]
 - [[CSR BitField Reference|CSR-BitField-Reference]]
 - [[Studio Extensions|Studio-Extensions]]

@@ -9,6 +9,7 @@
 
 | Page | Contents |
 | :--- | :--- |
+| [[GUI Walkthrough\|GUI-Walkthrough]] | Annotated tour of Edit Mode, Templates Carousel, and Focus Mode |
 | [[WaveJSON Reference\|WaveJSON-Reference]] | Wave tokens, clocks, buses, `period`/`phase`, groups, `head`/`foot`, `node`/`edge` |
 | [[CSR BitField Reference\|CSR-BitField-Reference]] | WaveDrom `reg` fields, multi-lane layouts, `attr`, `type`, `rotate`, endianness |
 | [[Studio Extensions\|Studio-Extensions]] | Optional `studio` annotations (`phases`, `seams`, `cards`, `dir`, `fills`, `markers`) and strict export |
